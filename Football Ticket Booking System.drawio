@@ -1,0 +1,40 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="FF95OGb6pMYKdr6dIjXg">
+    <mxGraphModel dx="847" dy="496" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-5" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Users" vertex="1">
+          <mxGeometry height="160" width="180" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-6" parent="0tzPrOWPqcsTp8fX4Bf8-5" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="User_id (PK)&lt;div&gt;full_name&lt;/div&gt;&lt;div&gt;email&lt;/div&gt;&lt;div&gt;role&amp;nbsp;&lt;/div&gt;&lt;div&gt;phone_number&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="180" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-7" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Matches" vertex="1">
+          <mxGeometry height="155" width="170" x="630" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-8" parent="0tzPrOWPqcsTp8fX4Bf8-7" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="match_id (PK)&lt;div&gt;fixture&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;tournament_category&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;base_ticket_price&lt;/span&gt;&lt;/div&gt;&lt;div&gt;match_status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="170" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-10" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Bookings" vertex="1">
+          <mxGeometry height="170" width="170" x="350" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-11" parent="0tzPrOWPqcsTp8fX4Bf8-10" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="booking_id (PK)&lt;br/&gt;user_id (FK → Users)&lt;br/&gt;match_id (FK → Matches)&lt;br/&gt;seat_number&lt;br/&gt;payment_status&lt;br/&gt;total_cost" vertex="1">
+          <mxGeometry height="120" width="170" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-12" edge="1" parent="1" source="0tzPrOWPqcsTp8fX4Bf8-6" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=none;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.002;entryY=0.169;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=ERmany;startFill=1;endFill=0;" target="0tzPrOWPqcsTp8fX4Bf8-11" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="240" y="320" as="sourcePoint" />
+            <mxPoint x="340" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0tzPrOWPqcsTp8fX4Bf8-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;startArrow=none;rounded=0;entryX=0;entryY=0.609;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;endFill=0;" target="0tzPrOWPqcsTp8fX4Bf8-8" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="520" y="220" as="sourcePoint" />
+            <mxPoint x="610" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
