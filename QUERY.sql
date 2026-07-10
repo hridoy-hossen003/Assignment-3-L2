@@ -194,7 +194,7 @@ SELECT
 FROM
   bookings
 WHERE
-  payment_status IS NULL ; 
+  payment_status IS NULl 
 
 
 -- =========================================================================
